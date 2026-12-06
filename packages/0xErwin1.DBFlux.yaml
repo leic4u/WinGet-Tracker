@@ -1,12 +1,12 @@
 id: 0xErwin1.DBFlux
 current_package:
-  version: "0.12.0"
+  version: "0.12.1"
   architecture:
     x64:
-      - url: https://github.com/0xErwin1/dbflux/releases/download/v0.12.0/dbflux-windows-amd64-setup.exe
-        hash: 5F27FDE7EA2278D0E9B469F2240FB793408305E0D0FB8202ABABAC9116F82145
-      - url: https://github.com/0xErwin1/dbflux/releases/download/v0.12.0/dbflux-windows-amd64.zip
-        hash: F868D76B3889248B6BC73F8BEE7B313D0A0730768BEB1FE5C7A57E32DCEA1991
+      - url: https://github.com/0xErwin1/dbflux/releases/download/v0.12.1/dbflux-windows-amd64-setup.exe
+        hash: A8CD2C7F8CB36A11CD4A03095C27301DF0A60A5D989D4AAF52D408435268B025
+      - url: https://github.com/0xErwin1/dbflux/releases/download/v0.12.1/dbflux-windows-amd64.zip
+        hash: AC986FB183D18A83151EF62A36B0110400C3DB30BAC743D29B978186AE422D56
 checkver:
   url: "https://github.com/0xErwin1/dbflux"
 autoupdate:
@@ -14,4 +14,4 @@ autoupdate:
     x64:
       - https://github.com/0xErwin1/dbflux/releases/download/v$version/dbflux-windows-amd64-setup.exe
       - https://github.com/0xErwin1/dbflux/releases/download/v$version/dbflux-windows-amd64.zip
-pr: https://github.com/microsoft/winget-pkgs/pull/495636
+pr: https://github.com/microsoft/winget-pkgs/pull/498277
