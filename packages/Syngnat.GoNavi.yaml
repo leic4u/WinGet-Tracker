@@ -1,17 +1,17 @@
 id: Syngnat.GoNavi
 current_package:
-  version: "1.2.5"
+  version: "1.2.6"
   architecture:
     arm64:
-      - url: https://github.com/Syngnat/GoNavi/releases/download/v1.2.5/GoNavi-1.2.5-Windows-Arm64-Installer.msi
-        hash: D91C4000008E37770397C4EDCD44847487EDD434331F3884E07EA43A1EDAC886
-      - url: https://github.com/Syngnat/GoNavi/releases/download/v1.2.5/GoNavi-1.2.5-Windows-Arm64-Portable.zip
-        hash: 193A7F667B679B409A5FD6AE5F0A7535C50BDF965B14E6FD5B3836E263339460
+      - url: https://github.com/Syngnat/GoNavi/releases/download/v1.2.6/GoNavi-1.2.6-Windows-Arm64-Installer.msi
+        hash: 5C02FE3DEBE6A2DE674C713433FC90A46C24A53AE812E10A21F3D95F0390FA12
+      - url: https://github.com/Syngnat/GoNavi/releases/download/v1.2.6/GoNavi-1.2.6-Windows-Arm64-Portable.zip
+        hash: A54416213E672CAAE5A10888208CEBBE9036B02A1ADF5137415A557705CEBFC7
     x64:
-      - url: https://github.com/Syngnat/GoNavi/releases/download/v1.2.5/GoNavi-1.2.5-Windows-Amd64-Installer.msi
-        hash: 80D45183DBCAD619FD3A0F4CC2A9233ACBD31D0FC1BB8874102F533AB002464D
-      - url: https://github.com/Syngnat/GoNavi/releases/download/v1.2.5/GoNavi-1.2.5-Windows-Amd64-Portable.zip
-        hash: 1EBA34C6B81B180D059F33B581B743E0DD23750AE7C8B04EB5CFC78D5BA38A70
+      - url: https://github.com/Syngnat/GoNavi/releases/download/v1.2.6/GoNavi-1.2.6-Windows-Amd64-Portable.zip
+        hash: 3AF8478CD4CF4B788B668DDCF86E081DF704E21502BCF26724F008925F5A7117
+      - url: https://github.com/Syngnat/GoNavi/releases/download/v1.2.6/GoNavi-1.2.6-Windows-Amd64-Installer.msi
+        hash: C73AC3585BCAEEEB98565B7B39B6834A767850D44C15E1EB897EFCBFACE44CF4
 checkver:
   url: "https://github.com/Syngnat/GoNavi"
 autoupdate:
@@ -22,4 +22,4 @@ autoupdate:
     arm64:
       - match_url: Windows-Arm64-Installer\.msi
       - match_url: Windows-Arm64-Portable\.zip
-pr: https://github.com/microsoft/winget-pkgs/pull/494895
+pr: https://github.com/microsoft/winget-pkgs/pull/498594
