@@ -1,17 +1,17 @@
 id: zerx-lab.FluxDown
 current_package:
-  version: "0.6.12"
+  version: "0.6.13"
   architecture:
     arm64:
-      - url: https://github.com/zerx-lab/FluxDown/releases/download/v0.6.12/FluxDown-0.6.12-windows-arm64-setup.exe
-        hash: 59293102C4F4C617687F9491C3ED39752F72FEF274265525F7361F699057792E
+      - url: https://github.com/zerx-lab/FluxDown/releases/download/v0.6.13/FluxDown-0.6.13-windows-arm64-setup.exe
+        hash: C545F0F159EB302170B8A72671B83315A4E4245B121FE6CB7304165C0F2E7FDD
     x64:
-      - url: https://github.com/zerx-lab/FluxDown/releases/download/v0.6.12/FluxDown-0.6.12-windows-x64-setup.exe
-        hash: B4785D2DAAAF47EECD90B1DC3994C9D7F37656CD242DA66F206373FE74A4FE15
+      - url: https://github.com/zerx-lab/FluxDown/releases/download/v0.6.13/FluxDown-0.6.13-windows-x64-setup.exe
+        hash: B3760DF836F6D95CE7A93F818EFB82B9DA35C3A35488590BF59EA2025695C3CA
 checkver:
   url: "https://github.com/zerx-lab/FluxDown"
 autoupdate:
   architecture:
     x64: https://github.com/zerx-lab/FluxDown/releases/download/v$version/FluxDown-$version-windows-x64-setup.exe
     arm64: https://github.com/zerx-lab/FluxDown/releases/download/v$version/FluxDown-$version-windows-arm64-setup.exe
-pr: https://github.com/microsoft/winget-pkgs/pull/501977
+pr: https://github.com/microsoft/winget-pkgs/pull/502697
