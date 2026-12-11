@@ -1,13 +1,13 @@
 id: amir1376.ABDownloadManager
 current_package:
-  version: "1.11.4"
+  version: "1.12.0"
   architecture:
     arm64:
-      - url: https://github.com/amir1376/ab-download-manager/releases/download/v1.11.4/ABDownloadManager_1.11.4_windows_arm64.exe
-        hash: E600506FD5A2C4F0455E130219AF3875563F6E7C41CB849E09A11B93F78A61D6
+      - url: https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_windows_arm64.exe
+        hash: 39A1A9FD09E7BC2E6E7BD02D7436F363E4D78D909F9ACF87554DE6511662C921
     x64:
-      - url: https://github.com/amir1376/ab-download-manager/releases/download/v1.11.4/ABDownloadManager_1.11.4_windows_x64.exe
-        hash: 36869D49D8806FAB9EC349FC6624DF377BF5286F453585D1475D3167A9F7CE13
+      - url: https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_windows_x64.exe
+        hash: A687EF48E2903308279023B8B04ADC71BFD3938E767A4DFD86C8BB69D0CFB1A9
 checkver:
   url: "https://github.com/amir1376/ab-download-manager"
 autoupdate:
@@ -15,4 +15,4 @@ autoupdate:
   architecture:
     x64: https://github.com/amir1376/ab-download-manager/releases/download/v$version/ABDownloadManager_$version_windows_x64.exe
     arm64: https://github.com/amir1376/ab-download-manager/releases/download/v$version/ABDownloadManager_$version_windows_arm64.exe
-pr: https://github.com/microsoft/winget-pkgs/pull/469247
+pr: https://github.com/microsoft/winget-pkgs/pull/503508
