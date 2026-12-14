@@ -1,10 +1,10 @@
 id: GamePP.GamePPLite
 current_package:
-  version: "6.1.326.1208"
+  version: "6.1.329.1211"
   architecture:
     x86:
-      - url: https://dllite.gamepp.com/checkupdate/update/Setup_6.1.326.1208.exe
-        hash: 72CC283AA5C37D7CD45D31C56D13D2F419A5323DEBA04DA292B9981D9190A9D9
+      - url: https://dllite.gamepp.com/checkupdate/update/Setup_6.1.329.1211.exe
+        hash: DF4CFAA2C0D3D5DAF2E30E885737A8C3B9D0FD52E695A69A2066D79C86112595
 checkver:
   url: https://liveupdate-lite.gamepp.com/checkupdate/updatelite.php?version=0&m=2
   jsonpath: "data.version"
@@ -12,4 +12,4 @@ autoupdate:
   architecture:
     x86: 
       jsonpath: "data.list.url"
-pr: https://github.com/microsoft/winget-pkgs/pull/501134
+pr: https://github.com/microsoft/winget-pkgs/pull/505822
