@@ -1,13 +1,13 @@
 id: feigeCode.Navop
 current_package:
-  version: "0.28.0"
+  version: "0.28.1"
   architecture:
     x64:
-      - url: https://github.com/feigeCode/navop/releases/download/v0.28.0/navop-0.28.0-windows-x64.msi
-        hash: 1BB884B2863A887175430CCA793107A1AFF0085C2559666B7F08B07EA26B33E3
+      - url: https://github.com/feigeCode/navop/releases/download/v0.28.1/navop-0.28.1-windows-x64.msi
+        hash: 911756E31D1F5666D818FD1F743E33A57CAA0399EFA4585340FA55A51724D598
     x86:
-      - url: https://github.com/feigeCode/navop/releases/download/v0.28.0/navop-0.28.0-win32.msi
-        hash: 0133CB0BF052FCDC12F86AC8ABABA7FF8A064E970F3D7122DFFF7C4056F04392
+      - url: https://github.com/feigeCode/navop/releases/download/v0.28.1/navop-0.28.1-win32.msi
+        hash: B4355CE5618B013EA6B6E2BB30FD935A3A7BCD23891640DC50E8E21D7A98C366
 checkver:
   url: "https://github.com/feigeCode/navop"
 autoupdate:
