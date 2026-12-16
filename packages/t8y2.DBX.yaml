@@ -1,13 +1,13 @@
 id: t8y2.DBX
 current_package:
-  version: "0.6.81"
+  version: "0.6.82"
   architecture:
     arm64:
-      - url: https://github.com/t8y2/dbx/releases/download/v0.6.81/DBX_0.6.81_arm64-setup.exe
-        hash: 1BD2BCDD9A147DFA7292B88F54C1C9ED07DEBBD59FBEFBAA0B3077237CEE8A88
+      - url: https://github.com/t8y2/dbx/releases/download/v0.6.82/DBX_0.6.82_arm64-setup.exe
+        hash: 5A6E1B907A9E9D9FAF790DA37E75F3C5FA36598B29D96EEE1DDC1DDFA0BA3232
     x64:
-      - url: https://github.com/t8y2/dbx/releases/download/v0.6.81/DBX_0.6.81_x64-setup.exe
-        hash: ECC0D0DD361F796C8ED93D2FA54E5204D616D2651537B73A1C91DD4594C347A4
+      - url: https://github.com/t8y2/dbx/releases/download/v0.6.82/DBX_0.6.82_x64-setup.exe
+        hash: D91849775B4B27C7540C5529FF1E47F0F8CE4BB732DEAE67710E93A613118CBD
 checkver:
   url: "https://github.com/t8y2/dbx"
 autoupdate:
@@ -15,4 +15,4 @@ autoupdate:
   architecture:
     x64: https://github.com/t8y2/dbx/releases/download/v$version/DBX_$version_x64-setup.exe
     arm64: https://github.com/t8y2/dbx/releases/download/v$version/DBX_$version_arm64-setup.exe
-pr: https://github.com/microsoft/winget-pkgs/pull/506303
+pr: https://github.com/microsoft/winget-pkgs/pull/507849
