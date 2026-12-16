@@ -1,13 +1,13 @@
 id: Coremail.CMClient
 current_package:
-  version: "4.2.4.1652"
+  version: "4.2.4.1660"
   architecture:
     x64:
-      - url: https://lunkrcdn.icoremail.net/cab/publish/lunkr4mail/cmclient_4.2.4-1652_amd64.exe
-        hash: 95499E276887D0D9A9F17C9B8B40B0E88ED18A0D7DD97294C562B953A786CDDA
+      - url: https://lunkrcdn.icoremail.net/cab/publish/lunkr4mail/cmclient_4.2.4-1660_amd64.exe
+        hash: 7444891C121453920EFA7AAC91877DAB604E5C722B1B4AF718BD2004D7777C10
     x86:
-      - url: https://lunkrcdn.icoremail.net/cab/publish/lunkr4mail/cmclient_4.2.4-1652_amd32.exe
-        hash: DCF93151365503A4FAEF4E912FBAA0C0BD8075701EC224820922C433EADF6D90
+      - url: https://lunkrcdn.icoremail.net/cab/publish/lunkr4mail/cmclient_4.2.4-1660_amd32.exe
+        hash: 66CE14CB5ABF7C8480F5919F6EF2EECCC947FAF53F3E48E5BB4DA48529D2B508
 checkver:
   url: https://betaweb.coremail.cn/adm_api/s/json?func=cim.common%3AcheckVersion
   method: POST
@@ -17,4 +17,4 @@ autoupdate:
   architecture:
     x86: https://lunkrcdn.icoremail.net/cab/publish/lunkr4mail/cmclient_$major.$minor.$patch-$build_amd32.exe
     x64: https://lunkrcdn.icoremail.net/cab/publish/lunkr4mail/cmclient_$major.$minor.$patch-$build_amd64.exe
-pr: https://github.com/microsoft/winget-pkgs/pull/489523
+pr: https://github.com/microsoft/winget-pkgs/pull/507916
