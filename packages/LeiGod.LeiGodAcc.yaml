@@ -1,10 +1,10 @@
 id: LeiGod.LeiGodAcc
 current_package:
-  version: "11.3.3.5"
+  version: "11.3.3.6"
   architecture:
     x86:
-      - url: https://update.leigod.com/soft/leigod/win/11.0.0.0/LeiGodSetup.11.3.3.5.exe
-        hash: 075591254F8485F8353D263DC4802A5BB2CE6107116592946FB317F2FB1A0BC7
+      - url: https://update.leigod.com/soft/leigod/win/11.0.0.0/LeiGodSetup.11.3.3.6.exe
+        hash: BA1FBB593DA1AD6E15D3D7D6492B0123658DF7EA5E0755F849AC7B6C0D86F830
 checkver:
   url: https://secapiv11.leigod.com/tools/version/list?size=20
   method: GET
@@ -15,4 +15,4 @@ checkver:
 autoupdate:
   architecture:
     x86: https://update.leigod.com/soft/leigod/win/$major.0.0.0/LeiGodSetup.$version.exe
-pr: https://github.com/microsoft/winget-pkgs/pull/503170
+pr: https://github.com/microsoft/winget-pkgs/pull/509366
