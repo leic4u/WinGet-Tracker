@@ -1,11 +1,11 @@
 id: ChinaMobile.mCloud
 current_package:
-  version: "8.10.0"
-  submit_version: "8.10.0.20261124"
+  version: "8.10.2"
+  submit_version: "8.10.2.20261217"
   architecture:
     x86:
-      - url: https://yun.mcloud.139.com/mCloudPc/v8100/mCloud-8.10.0-000.exe
-        hash: ACB104B6F22227C209D1E43A784039F9229928E8A1A7D7D28ADD00BD1EEBA224
+      - url: https://yun.mcloud.139.com/mCloudPc/v8102/mCloud-8.10.2-000.exe
+        hash: B653044A7CC86BB542200AD7A2D1FE94C67914A3F54C5EB1763CB787C0F9AD75
 checkver:
   url: https://user.yun.139.com/user/version/check
   method: POST
