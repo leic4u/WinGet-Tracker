@@ -1,17 +1,17 @@
 id: AnalyseDeCircuit.OxideTerm
 current_package:
-  version: "2.5.6"
+  version: "2.5.7"
   architecture:
     arm64:
-      - url: https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.5.6/OxideTerm_2.5.6_windows_arm64-setup.exe
-        hash: 34CAE3EB6EB1AF43524CCA0237D91A3D7B1013122FA93C63152BF8B872003522
+      - url: https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.5.7/OxideTerm_2.5.7_windows_arm64-setup.exe
+        hash: 8C9F61B8C3240EE0FCAA2FB6F5BDB24B2D88E3AE610B63D52F37606EC3EF30EE
     x64:
-      - url: https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.5.6/OxideTerm_2.5.6_windows_x64-setup.exe
-        hash: F9350253E198E3B885B233CE37983A0A503D2076620A54D392D9F82ECB5174DE
+      - url: https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.5.7/OxideTerm_2.5.7_windows_x64-setup.exe
+        hash: 11EF2D07FE79CCDC0733B1BC452C9D47CDAB14A27073055F1CB5424F9F873981
 checkver:
   url: "https://github.com/AnalyseDeCircuit/oxideterm"
 autoupdate:
   architecture:
     x64: https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v$version/OxideTerm_$version_windows_x64-setup.exe
     arm64: https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v$version/OxideTerm_$version_windows_arm64-setup.exe
-pr: https://github.com/microsoft/winget-pkgs/pull/512434
+pr: https://github.com/microsoft/winget-pkgs/pull/514450
