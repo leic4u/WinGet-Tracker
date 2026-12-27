@@ -1,17 +1,17 @@
 id: XiaoYouChR.GhostDownloader
 current_package:
-  version: "4.7.1"
+  version: "4.7.3"
   architecture:
     arm64:
-      - url: https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.7.1/Ghost-Downloader-v4.7.1-Windows-arm64-Setup.exe
-        hash: 6E0F3E894BE41415EA91C40861508EE7AF1A0DC9C1C116A4345A7E16961C4171
+      - url: https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.7.3/Ghost-Downloader-v4.7.3-Windows-arm64-Setup.exe
+        hash: 9BADE03BF7DEC46A4536D87C79D5C49E984C12DABE7E70D9AC75A6131FFCC148
     x64:
-      - url: https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.7.1/Ghost-Downloader-v4.7.1-Windows-x86_64-Setup.exe
-        hash: FB7C95E1103A96D2FD64B70171142265199C48BFF53A05E18CAD59D6E26CF227
+      - url: https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.7.3/Ghost-Downloader-v4.7.3-Windows-x86_64-Setup.exe
+        hash: C87D258218957E99240716ADB94EC6C791D4FE968C03E60450AEF5F9D61367D8
 checkver:
   url: "https://github.com/XiaoYouChR/Ghost-Downloader-3"
 autoupdate:
   architecture:
     x64: https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v$version/Ghost-Downloader-v$version-Windows-x86_64-Setup.exe
     arm64: https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v$version/Ghost-Downloader-v$version-Windows-arm64-Setup.exe
-pr: https://github.com/microsoft/winget-pkgs/pull/517110
+pr: https://github.com/microsoft/winget-pkgs/pull/518985
