@@ -27,6 +27,7 @@ jobs:
           ./scripts/sync-winget-fork.ps1
         env:
           WINGET_TOKEN: ${{ secrets.WINGET_TOKEN }}
+          WINGET_SYNC_TOKEN: ${{ secrets.WINGET_SYNC_TOKEN }}
 
       - name: Install dependencies
         shell: pwsh

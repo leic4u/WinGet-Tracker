@@ -55,7 +55,8 @@ winget install GitHub.cli --source winget
 
 | 变量 | 必需 | 说明 |
 | --- | --- | --- |
-| `WINGET_TOKEN` | 是 | GitHub Personal Access Token，需要 `public_repo` 权限，且对 fork 的 winget-pkgs 有写权限 |
+| `WINGET_TOKEN` | 是 | GitHub classic Personal Access Token，勾选 `repo` 与 `workflow` 权限，且对 fork 的 winget-pkgs 有写权限。缺少 `workflow` 时，上游改动 `.github/workflows/*` 后工作流无法自动同步 fork，必须网页手动 Sync fork |
+| `WINGET_SYNC_TOKEN` | 否 | 专用同步令牌（classic PAT，勾选 `repo` + `workflow`）。配置后 `sync-winget-fork.ps1` 优先用它同步 fork，失败时再回退到 `WINGET_TOKEN` |
 | `TG_BOT` | 否 | Telegram Bot Token，未配置时自动跳过通知 |
 | `TG_USER` | 否 | 接收消息的 Telegram Chat ID |
 
@@ -79,8 +80,9 @@ Fork 本仓库后，在 Actions 中手动执行一次 `WinGet Tracker` 工作流
 
 - **触发方式**：cron（`37 4,10,16,22 * * *`，每天四次）、`workflow_dispatch` 手动触发、以及供 cron-job.org 调用的 `repository_dispatch`
 - **运行环境**：`windows-latest`，工作流内的依赖安装、同步、检查、提交、清理、通知全部自动完成
-- **Secrets**：`WINGET_TOKEN`（必需）、`TG_BOT` / `TG_USER`（可选）
-- 工作流开始时会自动把 fork 的 winget-pkgs 主分支同步到上游 `microsoft/winget-pkgs`（见 `sync-winget-fork.ps1`），一般无需手动同步
+- **Secrets**：`WINGET_TOKEN`（必需）、`WINGET_SYNC_TOKEN`（可选）、`TG_BOT` / `TG_USER`（可选）
+- 工作流开始时会自动把 fork 的 winget-pkgs 主分支同步到上游 `microsoft/winget-pkgs`（见 `sync-winget-fork.ps1`）：先调 `merge-upstream` 接口，失败则强制重置 ref，多个令牌逐级尝试，一般无需手动同步
+- 若上游改动了 `.github/workflows/*`，缺少 `workflow` 权限的 PAT 会被 GitHub 拒绝同步（网页 Sync fork 用登录会话，不受此限制）。此时按日志提示给 `WINGET_TOKEN` 补 `workflow` 权限，或配置带 `workflow` 权限的 `WINGET_SYNC_TOKEN` 即可恢复自动同步
 - 通知步骤使用 `if: always()`，无论前序步骤是否成功，只要检测到更新就会推送报告
 
 ## 项目结构
@@ -234,7 +236,7 @@ current_package:
 | `config-fields.ps1` | 维护 | 统一读取配置版本字段，兼容蛇形 / 驼峰键名 |
 | `validate-config.ps1` | 维护 | 校验配置文件格式 |
 | `cleanup-merged-prs.ps1` | 维护 | 白名单清理已合并 / 已关闭 PR 的 komac 分支（GitHub API，手工分支不动） |
-| `sync-winget-fork.ps1` | 维护 | 将 fork 的 winget-pkgs 主分支同步到上游 |
+| `sync-winget-fork.ps1` | 维护 | 多策略将 fork 的 winget-pkgs 主分支同步到上游（merge-upstream → 强制重置 ref；支持 WINGET_SYNC_TOKEN 回退） |
 
 ## 工作流程
 
