@@ -2,12 +2,12 @@ id: dulaiduwang003.Pavise
 current_package:
   version: "3.4.0.2"
   architecture:
-    x86:
+    x64:
       - url: https://github.com/dulaiduwang003/Pavise-Game/releases/download/v3.4.0.2/Pavise.exe
         hash: 8E46AD984E78494A0946FF7DC1A49EE9B055B87BA82B59AE383CE0ED031C6B48
 checkver:
   url: "https://github.com/dulaiduwang003/Pavise-Game"
 autoupdate:
   architecture:
-    x86: https://github.com/dulaiduwang003/Pavise-Game/releases/download/v$version/Pavise.exe
+    x64: https://github.com/dulaiduwang003/Pavise-Game/releases/download/v$version/Pavise.exe
 pr: https://github.com/microsoft/winget-pkgs/pull/522699
