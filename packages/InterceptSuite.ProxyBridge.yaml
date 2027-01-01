@@ -1,10 +1,10 @@
 id: InterceptSuite.ProxyBridge
 current_package:
-  version: "4.4.0"
+  version: "4.4.1"
   architecture:
     x64:
-      - url: https://github.com/InterceptSuite/ProxyBridge/releases/download/v4.4.0_Windows/ProxyBridge-Setup-4.4.0.exe
-        hash: 9215B580DE4E98E8D28C88273137AA642CDA05A23EAB5FF9FA7C3CF500D24A5A
+      - url: https://github.com/InterceptSuite/ProxyBridge/releases/download/v4.4.1_Windows/ProxyBridge-Setup-4.4.1.exe
+        hash: 513150E70AB8FD86B5CA07998E038C6E7683C60852AB2B016A4BABA5802916B8
 checkver:
   url: https://api.github.com/repos/InterceptSuite/ProxyBridge/releases?per_page=5
   jsonpath: tag_name
@@ -12,4 +12,4 @@ checkver:
 autoupdate:
   architecture:
     x64: https://github.com/InterceptSuite/ProxyBridge/releases/download/v$version_Windows/ProxyBridge-Setup-$version.exe
-pr: https://github.com/microsoft/winget-pkgs/pull/497675
+pr: https://github.com/microsoft/winget-pkgs/pull/524466
