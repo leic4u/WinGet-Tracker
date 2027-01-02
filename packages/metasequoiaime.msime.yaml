@@ -1,0 +1,15 @@
+id: metasequoiaime.msime
+current_package:
+  version: "0.8.0"
+  architecture:
+    x64:
+      - url: https://github.com/metasequoiaime/msime/releases/download/windows-v0.8.0/MetasequoiaIME-Full_Setup_v0.8.0.exe
+        hash: 87D660E6B42E7A727CB1EFEFF1A7799931CD050939AA275AE64AEE1C0C60C18E
+checkver:
+  url: https://api.github.com/repos/metasequoiaime/msime/releases?per_page=100
+  jsonpath: tag_name
+  regex: '^windows-v(?<version>\d+(?:\.\d+)+)$'
+autoupdate:
+  architecture:
+    x64: https://github.com/metasequoiaime/msime/releases/download/windows-v$version/MetasequoiaIME-Full_Setup_v$version.exe
+pr: https://github.com/microsoft/winget-pkgs/pull/515700
